@@ -1,1 +1,1 @@
-![](../drawing-1.svg)
+![](./drawing-1.svg)
