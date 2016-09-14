@@ -1,1 +1,1 @@
-![](./wiki/drawing-2.svg)
+![](http://localhost/scratchpad.wiki/drawing-2.svg)
