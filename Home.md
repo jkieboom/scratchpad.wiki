@@ -1,1 +1,1 @@
-![](./drawing-1.svg)
+![](./wiki/drawing-1.svg)
